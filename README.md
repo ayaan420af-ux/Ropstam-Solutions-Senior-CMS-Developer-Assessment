@@ -65,7 +65,7 @@ aongau
 TECHNOLOGIES
 ------------
 
-WordPress, PHP, Shopify Liquid, JavaScript, CSS, WordPress APIs, Shopify Online Store 2.0, and Shopify Ajax Cart API.
+WordPress, PHP, Shopify Liquid, JavaScript, CSS, WordPress APIs, Shopify Online Store 2.0, Shopify CLI and Shopify Ajax Cart API.
 
 NOTES
 -----
